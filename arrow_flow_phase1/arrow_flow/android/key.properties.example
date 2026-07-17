@@ -1,0 +1,8 @@
+# Copy this file to android/key.properties (NOT committed to git) and fill
+# in your real release keystore details before building an AAB for
+# Google Play. See README.md "Signing & release build" for how to
+# generate the keystore itself with keytool.
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=arrowflow
+storeFile=/absolute/path/to/arrowflow-release.jks

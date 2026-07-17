@@ -1,0 +1,4 @@
+# Copy to android/local.properties (machine-specific, not committed).
+# flutter.sdk must point at your local Flutter SDK checkout.
+sdk.dir=/absolute/path/to/Android/sdk
+flutter.sdk=/absolute/path/to/flutter
